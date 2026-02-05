@@ -1,0 +1,295 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:14.64,0:00:15.93,Default,,0,0,0,,{\an8}Skadoosh.
+Dialogue: 0,0:00:22.19,0:00:25.69,Default,,0,0,0,,Dengan cahaya dari arah utara,\Nsaya mahu rumah saya
+Dialogue: 0,0:00:25.78,0:00:27.70,Default,,0,0,0,,betul-betul di sini.
+Dialogue: 0,0:00:27.78,0:00:31.16,Default,,0,0,0,,Forouzan, kita perlu ke England!
+Dialogue: 0,0:00:31.75,0:00:35.80,Default,,0,0,0,,Bukan masalah saya.\NSaya dah bersara, mulai sekarang.
+Dialogue: 0,0:00:38.13,0:00:42.76,Default,,0,0,0,,Forouzan, bangun! Kita perlu pergi!
+Dialogue: 0,0:00:45.09,0:00:49.09,Default,,0,0,0,,Kapal itu penuh bekalan.\NKita akan berpesta!
+Dialogue: 0,0:00:52.18,0:00:55.93,Default,,0,0,0,,Tulang saya! Weasel itu\Ndah belasah saya dengan teruk.
+Dialogue: 0,0:00:56.02,0:00:59.69,Default,,0,0,0,,Angkat saya. Malam ini kita berpesta.
+Dialogue: 0,0:00:59.77,0:01:02.48,Default,,0,0,0,,Basil, muzik serangan dalam D minor.
+Dialogue: 0,0:01:07.57,0:01:08.65,Default,,0,0,0,,Tapi anak saya!
+Dialogue: 0,0:01:08.74,0:01:11.08,Default,,0,0,0,,Tidak. Saya dah bersara.
+Dialogue: 0,0:01:11.16,0:01:12.62,Default,,0,0,0,,Baiklah.
+Dialogue: 0,0:01:13.12,0:01:17.00,Default,,0,0,0,,Saya tiada pilihan lain.\NSaya akan rampas kapal awak.
+Dialogue: 0,0:01:17.75,0:01:19.63,Default,,0,0,0,,Ya, dah tentu.
+Dialogue: 0,0:01:27.76,0:01:29.80,Default,,0,0,0,,Alamak! Senjata itu!
+Dialogue: 0,0:01:31.39,0:01:32.60,Default,,0,0,0,,Ambil yang itu!
+Dialogue: 0,0:01:33.52,0:01:37.73,Default,,0,0,0,,Hei! Saya Ratu Lanun!\NKamu tak boleh rompak saya!
+Dialogue: 0,0:01:37.81,0:01:39.23,Default,,0,0,0,,Reaper, ayuh!
+Dialogue: 0,0:01:40.06,0:01:40.89,Default,,0,0,0,,Reaper?
+Dialogue: 0,0:01:41.48,0:01:46.65,Default,,0,0,0,,- Saya perlu sembunyikannya.\N- Awak tinggalkan saya sekali lagi?
+Dialogue: 0,0:01:58.29,0:01:59.63,Default,,0,0,0,,Halang mereka, Alice!
+Dialogue: 0,0:02:14.60,0:02:16.31,Default,,0,0,0,,Itu makanan ke?
+Dialogue: 0,0:02:27.24,0:02:28.45,Default,,0,0,0,,Di sana!
+Dialogue: 0,0:02:34.12,0:02:37.08,Default,,0,0,0,,Ada sesuatu yang istimewa dalam peti itu!
+Dialogue: 0,0:02:37.58,0:02:38.66,Default,,0,0,0,,Kejar mereka!
+Dialogue: 0,0:03:14.20,0:03:16.08,Default,,0,0,0,,{\an8}"Kami ada misi baru,
+Dialogue: 0,0:03:16.16,0:03:20.21,Default,,0,0,0,,{\an8}ikut jalan Alfie ke Bandar Purba."
+Dialogue: 0,0:03:20.29,0:03:23.79,Default,,0,0,0,,{\an8}Bondar Purba? Alamak!
+Dialogue: 0,0:03:23.88,0:03:26.42,Default,,0,0,0,,{\an8}Menulis sambil berjalan memang susah.
+Dialogue: 0,0:03:28.30,0:03:31.14,Default,,0,0,0,,{\an8}Jadi, kita perlu cari jurnal Alfie?
+Dialogue: 0,0:03:32.88,0:03:37.72,Default,,0,0,0,,{\an8}Entahlah, itu seperti agak peribadi.\NKita patut buat apa sekarang?
+Dialogue: 0,0:03:37.81,0:03:38.81,Default,,0,0,0,,{\an8}Rukhmini?
+Dialogue: 0,0:03:39.64,0:03:41.52,Default,,0,0,0,,{\an8}Kamu tanya orang yang salah.
+Dialogue: 0,0:03:43.14,0:03:46.44,Default,,0,0,0,,{\an8}Okey, biar saya periksa. Jangan gelojoh.
+Dialogue: 0,0:03:46.52,0:03:49.36,Default,,0,0,0,,{\an8}Hei, Blade. Ibu awak ada snek British?
+Dialogue: 0,0:03:49.44,0:03:53.28,Default,,0,0,0,,{\an8}Saya suka rasa snek tempat baru.\NBeri saya kefahaman.
+Dialogue: 0,0:03:54.66,0:03:55.95,Default,,0,0,0,,Dia juga.
+Dialogue: 0,0:03:56.74,0:03:59.03,Default,,0,0,0,,Awak semua tunggu di luar.
+Dialogue: 0,0:03:59.12,0:04:02.42,Default,,0,0,0,,Tak boleh.\NAwak tahu segalanya tentang ayah saya.
+Dialogue: 0,0:04:02.50,0:04:04.42,Default,,0,0,0,,Saya perlu jumpa ibu awak!
+Dialogue: 0,0:04:04.50,0:04:07.00,Default,,0,0,0,,Ibu saya, Lady Lucinda dari Landreth,
+Dialogue: 0,0:04:07.09,0:04:11.47,Default,,0,0,0,,manipulatif, kejam,\Ndan sentiasa mengkritik awak.
+Dialogue: 0,0:04:11.55,0:04:13.01,Default,,0,0,0,,sampai awak menangis
+Dialogue: 0,0:04:13.09,0:04:15.43,Default,,0,0,0,,di majlis Lady Dandruff!
+Dialogue: 0,0:04:16.76,0:04:19.97,Default,,0,0,0,,Lady Dan…\NOkey, saya perlu jumpa Lady Dandruff!
+Dialogue: 0,0:04:20.06,0:04:22.52,Default,,0,0,0,,Tiada sesiapa akan bertemu sesiapa.
+Dialogue: 0,0:04:22.60,0:04:26.40,Default,,0,0,0,,Saya tak kisah.\NDia kedengaran menggerunkan.
+Dialogue: 0,0:04:27.61,0:04:28.44,Default,,0,0,0,,Apa…
+Dialogue: 0,0:04:29.40,0:04:31.74,Default,,0,0,0,,Ini dia. Rumah Landreth.
+Dialogue: 0,0:04:31.82,0:04:33.36,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:04:38.20,0:04:39.20,Default,,0,0,0,,Rumah.
+Dialogue: 0,0:04:44.29,0:04:46.92,Default,,0,0,0,,Besarnya!
+Dialogue: 0,0:04:47.00,0:04:49.75,Default,,0,0,0,,Dan saya pernah tinggal\Ndalam gunung berapi.
+Dialogue: 0,0:04:49.84,0:04:52.38,Default,,0,0,0,,Awak tak cakap yang awak kaya.
+Dialogue: 0,0:04:52.46,0:04:53.30,Default,,0,0,0,,Ooh!
+Dialogue: 0,0:04:53.38,0:04:56.09,Default,,0,0,0,,Apa? Sebentar. Dia buat apa…
+Dialogue: 0,0:05:07.35,0:05:10.10,Default,,0,0,0,,Tunggu di sini. Saya takkan lama.
+Dialogue: 0,0:05:52.07,0:05:55.62,Default,,0,0,0,,Kenapa awak belum tidur?\NBagaimana awak lepasi ibu?
+Dialogue: 0,0:05:56.19,0:05:58.23,Default,,0,0,0,,Saya buat seperti awak ajar.
+Dialogue: 0,0:06:04.29,0:06:05.54,Default,,0,0,0,,Luthera?
+Dialogue: 0,0:06:09.62,0:06:10.95,Default,,0,0,0,,Ibu.
+Dialogue: 0,0:06:12.04,0:06:13.46,Default,,0,0,0,,Gembira dapat…
+Dialogue: 0,0:06:14.63,0:06:15.59,Default,,0,0,0,,Helo.
+Dialogue: 0,0:06:16.17,0:06:18.05,Default,,0,0,0,,Kita ada pintu depan.
+Dialogue: 0,0:06:18.55,0:06:20.34,Default,,0,0,0,,Bukannya kamu guna.
+Dialogue: 0,0:06:20.84,0:06:24.55,Default,,0,0,0,,Saya tak mahu mengganggu.
+Dialogue: 0,0:06:24.64,0:06:27.89,Default,,0,0,0,,Cuma sebentar. Saya akan pergi lepas ini.
+Dialogue: 0,0:06:28.68,0:06:29.52,Default,,0,0,0,,Oh?
+Dialogue: 0,0:06:34.98,0:06:38.28,Default,,0,0,0,,Saya ucapkan selamat pagi British,\Nyang mulia!
+Dialogue: 0,0:06:44.58,0:06:46.12,Default,,0,0,0,,Cukup sopan untuk awak?
+Dialogue: 0,0:06:46.20,0:06:47.91,Default,,0,0,0,,Abaikan. Seperti saya buat.
+Dialogue: 0,0:06:48.00,0:06:52.42,Default,,0,0,0,,Oh! Helo, Cik Ibu Alfie.
+Dialogue: 0,0:06:52.50,0:06:55.21,Default,,0,0,0,,Ibu, ini kawan saya.\NKenalkan, Lady Lucinda.
+Dialogue: 0,0:06:55.80,0:06:58.22,Default,,0,0,0,,Ya, awak lebih suka saya hantar surat,
+Dialogue: 0,0:06:58.30,0:07:02.64,Default,,0,0,0,,minum teh dan ikut "protokol",\Ntapi kami ada misi…
+Dialogue: 0,0:07:02.72,0:07:04.26,Default,,0,0,0,,Kamu bawa tetamu!
+Dialogue: 0,0:07:04.35,0:07:06.94,Default,,0,0,0,,Yang sepatutnya tunggu di luar.
+Dialogue: 0,0:07:07.01,0:07:10.93,Default,,0,0,0,,Saya gembira\Ndia akhirnya berjaya cari kawan sebenar.
+Dialogue: 0,0:07:11.02,0:07:13.40,Default,,0,0,0,,Kamu semua perlu minum teh dulu.
+Dialogue: 0,0:07:13.98,0:07:17.94,Default,,0,0,0,,- Itu snek British ke?\N- Ada biskut segar dalam ketuhar. Ayuh!
+Dialogue: 0,0:07:18.03,0:07:21.37,Default,,0,0,0,,Jadi, biskut ini, ia datang\Ndalam pelbagai saiz, atau…
+Dialogue: 0,0:07:22.61,0:07:24.32,Default,,0,0,0,,Sebenarnya dia nampak baik.
+Dialogue: 0,0:07:24.41,0:07:26.50,Default,,0,0,0,,Ya. Kita akan lihat nanti.
+Dialogue: 0,0:07:39.34,0:07:43.18,Default,,0,0,0,,Letak di sana, Luthera.\NJangan lupa rapikan alas meja.
+Dialogue: 0,0:07:43.26,0:07:44.64,Default,,0,0,0,,Kamu sentiasa lupa.
+Dialogue: 0,0:07:44.72,0:07:46.14,Default,,0,0,0,,Mana ada.
+Dialogue: 0,0:07:47.31,0:07:49.10,Default,,0,0,0,,Kamu buat apa?
+Dialogue: 0,0:07:49.60,0:07:52.27,Default,,0,0,0,,Eh, saya bina serangga gergasi!
+Dialogue: 0,0:07:53.10,0:07:53.93,Default,,0,0,0,,Aduhai!
+Dialogue: 0,0:07:54.98,0:07:57.77,Default,,0,0,0,,Banyak betul kek kecil. Dan warnanya!
+Dialogue: 0,0:07:57.86,0:08:01.66,Default,,0,0,0,,Dan semuanya disusun tinggi!\NIni seperti kota kek!
+Dialogue: 0,0:08:05.07,0:08:07.24,Default,,0,0,0,,Saya harap kamu semua suka.
+Dialogue: 0,0:08:08.62,0:08:12.33,Default,,0,0,0,,Wah! Apa yang sedang berlaku?
+Dialogue: 0,0:08:12.41,0:08:14.45,Default,,0,0,0,,Itu pasti dadih lemon.
+Dialogue: 0,0:08:14.54,0:08:16.04,Default,,0,0,0,,Dadih lemon?
+Dialogue: 0,0:08:16.13,0:08:18.80,Default,,0,0,0,,Kenapa ia jijik tapi rasanya lazat?
+Dialogue: 0,0:08:22.97,0:08:25.18,Default,,0,0,0,,Kamu memang berselera.
+Dialogue: 0,0:08:26.59,0:08:28.09,Default,,0,0,0,,Terima kasih, Puan Mak.
+Dialogue: 0,0:08:28.72,0:08:30.60,Default,,0,0,0,,Lihatlah dia, terlopong.
+Dialogue: 0,0:08:30.68,0:08:33.23,Default,,0,0,0,,Nampaknya itu cuma saya.
+Dialogue: 0,0:08:33.31,0:08:35.02,Default,,0,0,0,,Wanita tak begitu, Luthera.
+Dialogue: 0,0:08:35.10,0:08:39.40,Default,,0,0,0,,Dia hargai tetamu yang bersikap budiman.
+Dialogue: 0,0:08:40.53,0:08:44.87,Default,,0,0,0,,Tuan Kecil Plum Blossom\Ntakkan pernah berubah.
+Dialogue: 0,0:08:48.20,0:08:50.16,Default,,0,0,0,,Awak ada anak, puan?
+Dialogue: 0,0:08:53.08,0:08:57.46,Default,,0,0,0,,Nama dia Rukh-Mini, kerana dia kecil.
+Dialogue: 0,0:08:59.96,0:09:01.92,Default,,0,0,0,,Menawan. Dan kamu?
+Dialogue: 0,0:09:02.51,0:09:03.89,Default,,0,0,0,,Serangga gergasi!
+Dialogue: 0,0:09:03.97,0:09:06.01,Default,,0,0,0,,Kenapa saya terus menjerit?
+Dialogue: 0,0:09:08.18,0:09:10.47,Default,,0,0,0,,Anak-anak boleh beri kebahagiaan.
+Dialogue: 0,0:09:10.97,0:09:12.18,Default,,0,0,0,,Oh, Alfie.
+Dialogue: 0,0:09:12.27,0:09:13.81,Default,,0,0,0,,Anak sulung saya.
+Dialogue: 0,0:09:14.52,0:09:16.11,Default,,0,0,0,,Walaupun dia Guru Perang,
+Dialogue: 0,0:09:16.19,0:09:21.15,Default,,0,0,0,,walaupun sibuk dengan misi, saya langsung\Ntak perlu minta dia datang melawat.
+Dialogue: 0,0:09:22.07,0:09:23.91,Default,,0,0,0,,Tak semua boleh jadi Alfie.
+Dialogue: 0,0:09:24.69,0:09:26.65,Default,,0,0,0,,Saya tak suruh kamu jadi Alfie.
+Dialogue: 0,0:09:26.74,0:09:28.87,Default,,0,0,0,,Kami tak boleh jadi awak.
+Dialogue: 0,0:09:35.08,0:09:37.37,Default,,0,0,0,,Bersopan ialah adab sejagat.
+Dialogue: 0,0:09:37.46,0:09:39.92,Default,,0,0,0,,walaupun kamu berangan jadi pahlawan.
+Dialogue: 0,0:09:40.67,0:09:42.84,Default,,0,0,0,,- Teh lagi?\N- Saya boleh tuang.
+Dialogue: 0,0:09:43.55,0:09:46.85,Default,,0,0,0,,- Kamu akan tumpah.\N- Mungkin semasa lima tahun!
+Dialogue: 0,0:09:46.92,0:09:48.84,Default,,0,0,0,,Okey. Baiklah, jika begitu.
+Dialogue: 0,0:09:48.93,0:09:52.18,Default,,0,0,0,,Mari lihat jika kamu masih ingat apa-apa.
+Dialogue: 0,0:09:53.97,0:09:57.02,Default,,0,0,0,,Jika kamu tuang begini,\Nteh akan terpercik!
+Dialogue: 0,0:09:57.52,0:10:00.69,Default,,0,0,0,,- Teh perlu disejukkan.\N- Kamu akan tumpah.
+Dialogue: 0,0:10:00.77,0:10:02.65,Default,,0,0,0,,- Tidak.\N- Gerakan yang lembut!
+Dialogue: 0,0:10:02.73,0:10:03.86,Default,,0,0,0,,Saya tahu caranya!
+Dialogue: 0,0:10:03.94,0:10:06.07,Default,,0,0,0,,Saya tak rasa ini tentang teh.
+Dialogue: 0,0:10:06.15,0:10:08.11,Default,,0,0,0,,Kamu memang saintis.
+Dialogue: 0,0:10:10.91,0:10:13.29,Default,,0,0,0,,Jika nak kacau, kacau betul-betul.
+Dialogue: 0,0:10:13.37,0:10:14.50,Default,,0,0,0,,Saya tahulah!
+Dialogue: 0,0:10:14.58,0:10:17.37,Default,,0,0,0,,Tak, kamu tak tahu. Ia untuk sejukkan teh.
+Dialogue: 0,0:10:17.46,0:10:19.88,Default,,0,0,0,,- Ia untuk gula!\N- Ia untuk dua-dua!
+Dialogue: 0,0:10:19.96,0:10:21.21,Default,,0,0,0,,Ia untuk dua-dua!
+Dialogue: 0,0:10:21.29,0:10:22.37,Default,,0,0,0,,Jaga adab kamu!
+Dialogue: 0,0:10:22.46,0:10:23.71,Default,,0,0,0,,Saya sangat beradab!
+Dialogue: 0,0:10:23.79,0:10:25.17,Default,,0,0,0,,- Ha!\N- Paling beradab.
+Dialogue: 0,0:10:25.76,0:10:30.39,Default,,0,0,0,,- Jangan langgar bahagian tepi cawan.\N- Jangan cuba mengajar saya!
+Dialogue: 0,0:10:38.60,0:10:39.48,Default,,0,0,0,,Nampaknya…
+Dialogue: 0,0:10:41.81,0:10:43.02,Default,,0,0,0,,Siapa peduli?
+Dialogue: 0,0:10:43.11,0:10:43.99,Default,,0,0,0,,Saya benci,
+Dialogue: 0,0:10:44.07,0:10:45.57,Default,,0,0,0,,saya memang tak suka.
+Dialogue: 0,0:10:50.74,0:10:53.16,Default,,0,0,0,,Saya akan bakar scones lagi.
+Dialogue: 0,0:10:53.87,0:10:54.91,Default,,0,0,0,,Maafkan saya.
+Dialogue: 0,0:10:58.25,0:10:59.54,Default,,0,0,0,,Saya akan kembali.
+Dialogue: 0,0:11:04.79,0:11:06.71,Default,,0,0,0,,Kita tak pernah bertengkar.
+Dialogue: 0,0:11:17.85,0:11:20.85,Default,,0,0,0,,Oh, helo. Awak dah bunuh mereka semua?
+Dialogue: 0,0:11:21.73,0:11:26.03,Default,,0,0,0,,Saya kalah kerana awak lari.\NAwak memang begitu.
+Dialogue: 0,0:11:26.11,0:11:31.62,Default,,0,0,0,,Sekurangnya saya berjuang untuk sesuatu\Ndan tak bersembunyi di sebuah pulau.
+Dialogue: 0,0:11:33.07,0:11:34.61,Default,,0,0,0,,Apa itu?
+Dialogue: 0,0:11:35.20,0:11:36.54,Default,,0,0,0,,Berjuang, ya?
+Dialogue: 0,0:11:36.62,0:11:37.70,Default,,0,0,0,,Itu memang betul.
+Dialogue: 0,0:11:39.54,0:11:42.17,Default,,0,0,0,,Dan langkah pertama ialah kekal hidup.
+Dialogue: 0,0:11:42.25,0:11:44.50,Default,,0,0,0,,Awak dan tuah bodoh awak.
+Dialogue: 0,0:11:55.18,0:11:56.64,Default,,0,0,0,,Awak perlukan bantuan?
+Dialogue: 0,0:11:57.76,0:11:59.64,Default,,0,0,0,,Tangan awak penuh crumpet.
+Dialogue: 0,0:12:06.15,0:12:07.69,Default,,0,0,0,,Tangan dah kosong.
+Dialogue: 0,0:12:16.28,0:12:18.37,Default,,0,0,0,,Wah. Banyak betul emas.
+Dialogue: 0,0:12:30.38,0:12:32.88,Default,,0,0,0,,Trofi ini mewakili pencapaian Alfie
+Dialogue: 0,0:12:32.97,0:12:35.10,Default,,0,0,0,,untuk jadi ketua kesateria.
+Dialogue: 0,0:12:45.77,0:12:49.32,Default,,0,0,0,,"Piala Anugerah Penguasaan Kapak Perang."
+Dialogue: 0,0:12:49.40,0:12:50.82,Default,,0,0,0,,Hebat!
+Dialogue: 0,0:12:51.57,0:12:55.37,Default,,0,0,0,,Jika saya kenal Alfie,\Njurnal dia pasti ada dalam bilik ini.
+Dialogue: 0,0:12:59.78,0:13:01.24,Default,,0,0,0,,Yang itu apa?
+Dialogue: 0,0:13:01.33,0:13:02.16,Default,,0,0,0,,Apa?
+Dialogue: 0,0:13:02.87,0:13:04.12,Default,,0,0,0,,Mengeja.
+Dialogue: 0,0:13:04.21,0:13:06.00,Default,,0,0,0,,Dari sekolah rendah.
+Dialogue: 0,0:13:06.08,0:13:07.08,Default,,0,0,0,,Comel.
+Dialogue: 0,0:13:08.21,0:13:10.21,Default,,0,0,0,,Saya tak mahu campur…
+Dialogue: 0,0:13:10.75,0:13:12.46,Default,,0,0,0,,Seperti orang masuk campur…
+Dialogue: 0,0:13:12.96,0:13:14.38,Default,,0,0,0,,Ibu saya?
+Dialogue: 0,0:13:14.47,0:13:17.77,Default,,0,0,0,,- Ya. Apa masalahnya?\N- Dari dulu lagi.
+Dialogue: 0,0:13:18.43,0:13:22.98,Default,,0,0,0,,Alfie adalah kesateria dia,\Njadi dia mahu saya jadi cik muda.
+Dialogue: 0,0:13:23.06,0:13:25.02,Default,,0,0,0,,Salinan sempurna dirinya.
+Dialogue: 0,0:13:26.23,0:13:27.69,Default,,0,0,0,,Saya mengecewakan.
+Dialogue: 0,0:13:27.77,0:13:31.07,Default,,0,0,0,,Dia perlu lihat awak\Nseperti kami lihat awak.
+Dialogue: 0,0:13:33.57,0:13:36.78,Default,,0,0,0,,Ia memang mudah\Nuntuk rasa cemburu dengan dia,
+Dialogue: 0,0:13:36.86,0:13:38.95,Default,,0,0,0,,tapi Alfie buat ia jadi mustahil.
+Dialogue: 0,0:13:40.70,0:13:42.54,Default,,0,0,0,,Ibu tak percayakan saya,
+Dialogue: 0,0:13:43.33,0:13:46.17,Default,,0,0,0,,tapi Alfie, dia sentiasa percayakan saya.
+Dialogue: 0,0:13:48.75,0:13:49.79,Default,,0,0,0,,Hei, abang.
+Dialogue: 0,0:13:50.54,0:13:53.50,Default,,0,0,0,,Di mana awak sembunyikan rahsia awak?
+Dialogue: 0,0:13:55.42,0:13:58.88,Default,,0,0,0,,Semasa saya kecil,\Ndia simpan pedang di rak tinggi,
+Dialogue: 0,0:13:58.97,0:14:00.39,Default,,0,0,0,,supaya saya tak curi.
+Dialogue: 0,0:14:01.93,0:14:03.81,Default,,0,0,0,,Atas rak tinggi?
+Dialogue: 0,0:14:17.36,0:14:18.78,Default,,0,0,0,,Jurnal Alfie.
+Dialogue: 0,0:14:25.49,0:14:26.32,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:14:30.67,0:14:32.34,Default,,0,0,0,,Sarung tangan itu!
+Dialogue: 0,0:14:33.00,0:14:35.09,Default,,0,0,0,,Itu seperti Roda Petir!
+Dialogue: 0,0:14:35.59,0:14:37.22,Default,,0,0,0,,Ini! Gerbang Purba.
+Dialogue: 0,0:14:37.30,0:14:40.39,Default,,0,0,0,,Pasti simbol ini\Nadalah tanda Bandar Purba.
+Dialogue: 0,0:14:43.72,0:14:44.68,Default,,0,0,0,,Kita dah jumpa.
+Dialogue: 0,0:14:45.68,0:14:47.77,Default,,0,0,0,,Boom! Jurnal ditemui.
+Dialogue: 0,0:14:47.85,0:14:49.14,Default,,0,0,0,,Raikannya!
+Dialogue: 0,0:14:52.48,0:14:55.11,Default,,0,0,0,,Saya dan Diya hasut anak yatim
+Dialogue: 0,0:14:55.19,0:14:58.07,Default,,0,0,0,,untuk berdiri dalam kurta panjang
+Dialogue: 0,0:14:58.15,0:14:59.90,Default,,0,0,0,,dan ganggu pengawal.
+Dialogue: 0,0:14:59.99,0:15:01.99,Default,,0,0,0,,Mereka terus ditangkap.
+Dialogue: 0,0:15:02.07,0:15:03.11,Default,,0,0,0,,Kelakar betul!
+Dialogue: 0,0:15:04.33,0:15:05.16,Default,,0,0,0,,Jadi…
+Dialogue: 0,0:15:07.66,0:15:11.37,Default,,0,0,0,,Kita dah dapatkannya. Mari teruskan.
+Dialogue: 0,0:15:12.71,0:15:13.71,Default,,0,0,0,,Awalnya?
+Dialogue: 0,0:15:16.13,0:15:17.55,Default,,0,0,0,,Atau…
+Dialogue: 0,0:15:17.63,0:15:20.05,Default,,0,0,0,,kita boleh minum secawan teh lagi?
+Dialogue: 0,0:15:21.01,0:15:25.01,Default,,0,0,0,,Dan saya boleh ceritakan pengembaraan kita\Nkepada Puan Mak.
+Dialogue: 0,0:15:27.35,0:15:31.23,Default,,0,0,0,,Saya boleh benarkan kamu\Ntuang teh sendiri, rasanya.
+Dialogue: 0,0:15:41.65,0:15:43.44,Default,,0,0,0,,Mungkin cuma seketika.
+Dialogue: 0,0:15:43.53,0:15:45.49,Default,,0,0,0,,Luthera dari Landreth!
+Dialogue: 0,0:15:47.62,0:15:49.62,Default,,0,0,0,,Serah diri!
+Dialogue: 0,0:15:50.12,0:15:54.12,Default,,0,0,0,,Datang dengan aman\Ndan kami takkan apa-apakan kawan awak.
+Dialogue: 0,0:15:54.67,0:15:58.38,Default,,0,0,0,,Selamat? Adakah kita\Nmerancang untuk bunuh mereka, tuan?
+Dialogue: 0,0:15:58.46,0:15:59.96,Default,,0,0,0,,Diamlah, Kevin.
+Dialogue: 0,0:16:00.05,0:16:00.88,Default,,0,0,0,,Nama saya…
+Dialogue: 0,0:16:05.18,0:16:08.27,Default,,0,0,0,,Lulu, apa masalahnya?\NApa yang kamu dah lakukan?
+Dialogue: 0,0:16:08.35,0:16:10.81,Default,,0,0,0,,Itu Drake. Pasti dia ekori kami.
+Dialogue: 0,0:16:11.43,0:16:12.43,Default,,0,0,0,,Saya benci dia.
+Dialogue: 0,0:16:13.89,0:16:17.10,Default,,0,0,0,,Sir Drake? Kenapa Guru Perang buru kamu?
+Dialogue: 0,0:16:17.19,0:16:19.73,Default,,0,0,0,,Tiada masa, tapi saya akan uruskan.
+Dialogue: 0,0:16:19.82,0:16:22.20,Default,,0,0,0,,Menyerah sebelum ia jadi lebih teruk.
+Dialogue: 0,0:16:22.70,0:16:23.83,Default,,0,0,0,,Awak tak faham.
+Dialogue: 0,0:16:23.90,0:16:28.03,Default,,0,0,0,,Awak ada satu minit untuk keluar\Nsebelum kami pecahkan pintu.
+Dialogue: 0,0:16:28.12,0:16:31.42,Default,,0,0,0,,Tak perlu buat begitu.\NMereka akan keluar. Sebentar.
+Dialogue: 0,0:16:31.50,0:16:32.79,Default,,0,0,0,,Sedia untuk serang.
+Dialogue: 0,0:16:35.71,0:16:38.96,Default,,0,0,0,,Kamu berdua.\NTebang pokok paling besar di sini.
+Dialogue: 0,0:16:39.04,0:16:40.83,Default,,0,0,0,,Kita akan pecah masuk.
+Dialogue: 0,0:16:40.92,0:16:42.21,Default,,0,0,0,,- Ya, tuan.\N- Ya.
+Dialogue: 0,0:16:42.30,0:16:45.22,Default,,0,0,0,,Serbu rumah bangsawan? Tuan, kita…
+Dialogue: 0,0:16:47.97,0:16:51.02,Default,,0,0,0,,Luthera munasabah. Kita boleh berunding.
+Dialogue: 0,0:16:51.60,0:16:52.44,Default,,0,0,0,,Apa?
+Dialogue: 0,0:16:53.48,0:16:56.40,Default,,0,0,0,,Tunggu luar semasa\Nkami serbu Rumah Landreth.
+Dialogue: 0,0:16:56.48,0:17:00.48,Default,,0,0,0,,Jika kamu beralih,\Nsaya akan cabut mata awak.
+Dialogue: 0,0:17:01.11,0:17:03.49,Default,,0,0,0,,Jelas tak, Calvin?
+Dialogue: 0,0:17:04.11,0:17:05.70,Default,,0,0,0,,Jelas, tuan.
+Dialogue: 0,0:17:19.67,0:17:20.67,Default,,0,0,0,,Saya mahu ini!
+Dialogue: 0,0:17:23.46,0:17:25.71,Default,,0,0,0,,Alamak! Bukan trofi Alfie!
+Dialogue: 0,0:17:27.30,0:17:30.51,Default,,0,0,0,,Ini seperti cemeti, tapi lebih kejam.
+Dialogue: 0,0:17:31.76,0:17:33.30,Default,,0,0,0,,Dia akan faham.
+Dialogue: 0,0:17:38.48,0:17:40.07,Default,,0,0,0,,Tolong berhati-hati.
+Dialogue: 0,0:17:40.15,0:17:44.28,Default,,0,0,0,,Ya! Awak dapat itu. Awak dapat ini.\NHebat, okey. Saya dapat apa?
+Dialogue: 0,0:17:47.07,0:17:48.24,Default,,0,0,0,,Aduhai.
+Dialogue: 0,0:17:58.33,0:18:01.25,Default,,0,0,0,,Itu tentera England. Kamu takkan menang.
+Dialogue: 0,0:18:01.34,0:18:02.34,Default,,0,0,0,,Lihatlah.
+Dialogue: 0,0:18:15.02,0:18:15.85,Default,,0,0,0,,Rumah saya!
+Dialogue: 0,0:18:25.94,0:18:27.65,Default,,0,0,0,,Aduh, itu panas, ya?
+Dialogue: 0,0:18:29.28,0:18:30.28,Default,,0,0,0,,Itu lebih baik?
+Dialogue: 0,0:18:43.00,0:18:44.25,Default,,0,0,0,,Rasa kemarahan saya!
+Dialogue: 0,0:18:46.59,0:18:49.80,Default,,0,0,0,,Serangan trofi, saya bawakan kesakitan!
+Dialogue: 0,0:18:49.88,0:18:53.84,Default,,0,0,0,,Itu P, A, I, N. Sakit!
+Dialogue: 0,0:19:01.52,0:19:03.48,Default,,0,0,0,,Adakah itu pedang Alfie?
+Dialogue: 0,0:19:03.98,0:19:07.23,Default,,0,0,0,,Saya bertarung dengan pedang\Nmilik Guru Perang.
+Dialogue: 0,0:19:09.74,0:19:10.58,Default,,0,0,0,,Saya!
+Dialogue: 0,0:19:24.04,0:19:27.79,Default,,0,0,0,,Pasukan bantuan.\NSebentar lagi awak akan tewas.
+Dialogue: 0,0:19:38.43,0:19:39.43,Default,,0,0,0,,Mari sini.
+Dialogue: 0,0:20:05.67,0:20:06.67,Default,,0,0,0,,Apa?
+Dialogue: 0,0:20:09.17,0:20:10.42,Default,,0,0,0,,- Hei!\N- Apa khabar?
+Dialogue: 0,0:20:10.51,0:20:11.51,Default,,0,0,0,,Kami pergi dulu.
+Dialogue: 0,0:20:13.47,0:20:15.39,Default,,0,0,0,,Awak berbeza, Colin.
+Dialogue: 0,0:20:21.85,0:20:24.27,Default,,0,0,0,,Kamu! Corbin! Ke mana mereka pergi?
+Dialogue: 0,0:20:24.35,0:20:26.56,Default,,0,0,0,,Kenapa kamu hanya berdiri di situ?
+Dialogue: 0,0:20:28.48,0:20:30.65,Default,,0,0,0,,Saya tak dibenarkan bergerak.
+Dialogue: 0,0:20:31.61,0:20:34.32,Default,,0,0,0,,Kamu memang tak guna, melanggar arahan…
+Dialogue: 0,0:20:34.40,0:20:35.99,Default,,0,0,0,,Kamu akan menyesal.
+Dialogue: 0,0:20:37.53,0:20:41.08,Default,,0,0,0,,Cari mereka. Saya mahu mereka ditangkap.
+Dialogue: 0,0:20:49.50,0:20:53.50,Default,,0,0,0,,Itu parti teh kedua paling teruk\Nyang saya pernah pergi.
+Dialogue: 0,0:20:55.88,0:20:59.18,Default,,0,0,0,,- Ada sesiapa lapar?\N- Bila kamu tak pernah lapar?
+Dialogue: 0,0:21:02.27,0:21:04.86,Default,,0,0,0,,Hei. Dia akan berubah.
+Dialogue: 0,0:21:05.56,0:21:09.15,Default,,0,0,0,,Saya tak perlukan itu.\NSaya cuma perlukan ini.
+Dialogue: 0,0:21:17.82,0:21:20.36,Default,,0,0,0,,Kenapa ia penting untuk awak?
+Dialogue: 0,0:21:20.45,0:21:24.00,Default,,0,0,0,,Oh, awak tahu saya suka pakai aksesori.
+Dialogue: 0,0:21:26.58,0:21:28.58,Default,,0,0,0,,Gerakkan saya lebih cepat.
+Dialogue: 0,0:21:35.38,0:21:37.17,Default,,0,0,0,,Tak boleh lari kali ini.
+Dialogue: 0,0:21:37.26,0:21:38.43,Default,,0,0,0,,Di sini!
+Dialogue: 0,0:21:38.51,0:21:40.43,Default,,0,0,0,,- Arah ini!\N- Kepung mereka!
+Dialogue: 0,0:21:56.36,0:21:58.74,Default,,0,0,0,,Ayuh! Panjat cepat!
+Dialogue: 0,0:21:58.82,0:22:00.95,Default,,0,0,0,,Awak dan tuah bodoh awak.
+Dialogue: 0,0:22:02.95,0:22:04.16,Default,,0,0,0,,Awak akan buat apa?
+Dialogue: 0,0:22:08.71,0:22:11.67,Default,,0,0,0,,Saya rasa kita dah\Nkepung mereka! Ikut saya!
+Dialogue: 0,0:22:11.75,0:22:14.17,Default,,0,0,0,,- Mana mereka?\N- Bukankah di sini?
+Dialogue: 0,0:22:14.25,0:22:15.88,Default,,0,0,0,,Mungkin mereka ke sini.
+Dialogue: 0,0:22:15.96,0:22:20.17,Default,,0,0,0,,Ya, mungkin.\NBasil, beri kami muzik "arah ini"!
+Dialogue: 0,0:22:32.40,0:22:33.82,Default,,0,0,0,,Sama-sama.
+Dialogue: 0,0:23:04.89,0:23:10.31,Default,,0,0,0,,Terjemahan sari kata oleh Muhd Syamil

@@ -1,0 +1,34 @@
+# Subtitles for [Toonworld4all] Kung Fu Panda The Dragon Knight S03E06 1080p HEVC 10bit NF WEB-DL [Hindi-Eng] DD5.1 ESub
+
+Language: eng
+Title: English (SDH)
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/debb1ba43e330755a392f8d592e0d560.ass
+Filename: d8854900c1612d50_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: unknown
+Title: Malay
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/3eb693cf3ed725936056f757e31669bc.ass
+Filename: 58e9fb2d6791716c_unknown_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: hin
+Title: Hindi (Forced)
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/75c0db300574e108c9b21e8ebedaa960.ass
+Filename: 3541ccd473b13b1c_hin_2.ass
+
+--------------------------------------------------------------------------------
+
+Language: jpn
+Title: Japanese
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/7b565a279d9f75c097fbe12206dc7853.ass
+Filename: a57a581235255c07_jpn_3.ass
+
+--------------------------------------------------------------------------------
+
